@@ -1,0 +1,12 @@
+# Top-level ignores
+node_modules/
+.DS_Store
+
+# Frontend specific ignores
+frontend/.next/
+frontend/node_modules/
+
+# Backend specific ignores
+backend/node_modules/
+backend/.env
+backend/uploads/
